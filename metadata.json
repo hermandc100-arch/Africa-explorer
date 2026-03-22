@@ -1,0 +1,5 @@
+{
+  "name": "Turneo - Explore Africa",
+  "description": "Discover the wonders of Africa with Turneo. Explore featured destinations, interactive maps, and get personalized travel advice from our AI chatbot.",
+  "requestFramePermissions": ["geolocation"]
+}
